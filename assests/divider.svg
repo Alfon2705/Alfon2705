@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="28" viewBox="0 0 1000 28" role="img" aria-label="separador">
+  <defs>
+    <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff9c" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00ff9c" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#00d1ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="0" y="13" width="1000" height="2" fill="url(#ln)"/>
+  <g font-family="'DejaVu Sans Mono','JetBrains Mono','Fira Code','Courier New',monospace" font-size="13" fill="#00ff9c" text-anchor="middle">
+    <rect x="466.0" y="3" width="68" height="22" rx="4" fill="#0a0e14" stroke="#00ff9c" stroke-opacity="0.6"/>
+    <text x="500.0" y="18">[ // ]</text>
+  </g>
+  <circle cy="14" r="3.5" fill="#00d1ff" filter="url(#g)">
+    <animate attributeName="cx" values="0;1000" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
