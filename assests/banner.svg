@@ -1,1 +1,53 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Terminal: Alfonso, Ciberseguridad e IA">
+  <defs>
+    <clipPath id="frame"><rect width="1000" height="330" rx="14"/></clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#101c27" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00ff9c" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00ff9c" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#00ff9c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff9c"/>
+      <stop offset="1" stop-color="#00d1ff"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="c_l1"><rect x="36" y="76" height="30" width="0"><animate attributeName="width" calcMode="discrete" begin="0.60s" dur="1.03s" fill="freeze" values="0.0;12.0;24.1;36.1;48.2;60.2;72.2;84.3;96.3;108.4;120.4;132.4;144.5;156.5;168.6;180.6;192.6;204.7;216.7;228.8;240.8;252.8;264.9;276.9"/></rect></clipPath>
+    <clipPath id="c_l2"><rect x="36" y="116" height="44" width="0"><animate attributeName="width" calcMode="discrete" begin="1.98s" dur="1.20s" fill="freeze" values="0.0;20.5;40.9;61.4;81.9;102.3;122.8;143.3;163.7;184.2;204.7;225.1;245.6;266.1;286.6;307.0;327.5;348.0;368.4;388.9;409.4;429.8;450.3;470.8;491.2;511.7;532.2;552.6;573.1;593.6;614.0"/></rect></clipPath>
+    <clipPath id="c_l3"><rect x="36" y="182" height="30" width="0"><animate attributeName="width" calcMode="discrete" begin="3.53s" dur="1.35s" fill="freeze" values="0.0;12.0;24.1;36.1;48.2;60.2;72.2;84.3;96.3;108.4;120.4;132.4;144.5;156.5;168.6;180.6;192.6;204.7;216.7;228.8;240.8;252.8;264.9;276.9;289.0;301.0;313.0;325.1;337.1;349.2;361.2"/></rect></clipPath>
+    <clipPath id="c_l4"><rect x="36" y="218" height="30" width="0"><animate attributeName="width" calcMode="discrete" begin="5.23s" dur="1.35s" fill="freeze" values="0.0;12.0;24.1;36.1;48.2;60.2;72.2;84.3;96.3;108.4;120.4;132.4;144.5;156.5;168.6;180.6;192.6;204.7;216.7;228.8;240.8;252.8;264.9;276.9;289.0;301.0;313.0;325.1;337.1;349.2;361.2;373.2;385.3;397.3;409.4;421.4;433.4;445.5;457.5;469.6;481.6;493.6;505.7;517.7;529.8;541.8;553.8;565.9;577.9;590.0;602.0;614.0;626.1;638.1;650.2"/></rect></clipPath>
+    <clipPath id="c_l5"><rect x="36" y="268" height="30" width="0"><animate attributeName="width" calcMode="discrete" begin="6.93s" dur="0.85s" fill="freeze" values="0.0;12.0;24.1;36.1;48.2;60.2;72.2;84.3;96.3;108.4;120.4;132.4;144.5;156.5;168.6;180.6;192.6;204.7"/></rect></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="330" fill="#0a0e14"/>
+    <rect width="1000" height="330" fill="url(#grid)"/>
+    <rect y="0" width="1000" height="90" fill="url(#scan)">
+      <animate attributeName="y" values="-90;330" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1000" height="36" fill="#0f1620"/>
+    <circle cx="24" cy="18" r="6" fill="#ff5f56"/><circle cx="46" cy="18" r="6" fill="#ffbd2e"/><circle cx="68" cy="18" r="6" fill="#27c93f"/>
+    <text x="500.0" y="23" text-anchor="middle" font-family="'DejaVu Sans Mono','JetBrains Mono','Fira Code','Courier New',monospace" font-size="13" fill="#5c6b7a">alfon@sec-lab: ~</text>
+    <g clip-path="url(#c_l1)"><text x="36" y="96" font-family="'DejaVu Sans Mono','JetBrains Mono','Fira Code','Courier New',monospace" font-size="20" xml:space="preserve"><tspan fill="#00ff9c">alfon@sec-lab</tspan><tspan fill="#00d1ff">:~$ </tspan><tspan fill="#e6edf3">whoami</tspan></text></g>
+    <g clip-path="url(#c_l2)" filter="url(#glow)"><text x="36" y="150" font-family="'DejaVu Sans Mono','JetBrains Mono','Fira Code','Courier New',monospace" font-size="34" xml:space="preserve"><tspan fill="#00ff9c" font-weight="bold">Alfonso // Ciberseguridad + IA</tspan></text></g>
+    <g clip-path="url(#c_l3)"><text x="36" y="202" font-family="'DejaVu Sans Mono','JetBrains Mono','Fira Code','Courier New',monospace" font-size="20" xml:space="preserve"><tspan fill="#00ff9c">alfon@sec-lab</tspan><tspan fill="#00d1ff">:~$ </tspan><tspan fill="#e6edf3">cat focus.txt</tspan></text></g>
+    <g clip-path="url(#c_l4)"><text x="36" y="238" font-family="'DejaVu Sans Mono','JetBrains Mono','Fira Code','Courier New',monospace" font-size="20" xml:space="preserve"><tspan fill="#00d1ff">defensive security / applied AI / full-stack / homelab</tspan></text></g>
+    <g clip-path="url(#c_l5)"><text x="36" y="288" font-family="'DejaVu Sans Mono','JetBrains Mono','Fira Code','Courier New',monospace" font-size="20" xml:space="preserve"><tspan fill="#00ff9c">alfon@sec-lab</tspan><tspan fill="#00d1ff">:~$ </tspan></text></g>
+    <rect x="240.7" y="271" width="12" height="22" fill="#00ff9c" opacity="0">
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.5;1" dur="1s" begin="7.79s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(964,64)">
+      <rect x="-262" y="-22" width="262" height="34" rx="6" fill="#06130e" stroke="#00ff9c" stroke-opacity="0.8"/>
+      <circle cx="-244" cy="-5" r="5" fill="#00ff9c">
+        <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="-230" y="0" font-family="'DejaVu Sans Mono','JetBrains Mono','Fira Code','Courier New',monospace" font-size="14" fill="#00ff9c" letter-spacing="1">ABIERTO A ROLES JUNIOR</text>
+    </g>
+    <rect x="0" y="327" width="1000" height="3" fill="url(#edge)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="329" rx="14" fill="none" stroke="#1b2a38"/>
+</svg>
