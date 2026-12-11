@@ -61,7 +61,7 @@ fuera_del_terminal: deporte de alto nivel (Campeón de España)
 - **Validación:** comparativa con GMM, Ward y DBSCAN, PCA y **Jackknife** (20 submuestras) con un 99,8 % de clientes que mantienen segmento de media.
 - **Entrega:** informe en PDF, dashboard interactivo y tests.
 
-### 🧪 [Formulatex](https://github.com/Alfon2705/Formulatex) &nbsp;·&nbsp; [🌐 demo en vivo](https://formulatex.vercel.app/)
+### 🧪 [Formulatex](https://github.com/Alfon2705/Formulatex) &nbsp;·&nbsp; [🌐 demo en vivo](https://formuocr.vercel.app/)
 
 > De una foto de una ecuación (manuscrita o impresa) a **código LaTeX limpio y editable**, con vista previa en tiempo real para comprobar el resultado.
 
