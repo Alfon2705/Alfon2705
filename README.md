@@ -47,7 +47,7 @@ fuera_del_terminal: deporte de alto nivel (Campeón de España)
 
 | | En qué estoy |
 |---|---|
-| 🧪 | **Homelab:** montando mi laboratorio en casa para practicar seguridad defensiva en un entorno controlado |
+| 🧪 | **Homelab:** montando mi laboratorio en casa para practicar seguridad defensiva en un entorno controlado, mejorar mi manejo de redes y montar servicios útiles para mi casa |
 | 🎓 | **TFG:** almacenamiento de **evidencias forenses en un entorno post-cuántico** (cadena de custodia y firma digital post-cuántica) |
 | 📈 | **Asistente de trading con dinero ficticio** y precios reales de mercado (Python + Streamlit), para probar decisiones asistidas por IA sin riesgo |
 | 🛡️ | **Portfolio** de proyectos de seguridad, IA aplicada y full-stack, publicados aquí con README, demo y tests |
