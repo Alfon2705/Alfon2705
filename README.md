@@ -25,10 +25,21 @@ $ cat perfil.txt
 rol        : estudiante -> junior en ciberseguridad / IA
 estudios   : Grado en Ciberseguridad e IA (UMA), 4.º curso
 enfoque    : defender, medir y automatizar
+favoritos  : informática forense | análisis de malware | pentesting
 laboratorio: homelab propio (en construcción)
 idiomas    : ES nativo | EN B2 | FR B1
 fuera_del_terminal: deporte de alto nivel (Campeón de España)
 ```
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 🎯 `> favoritos`
+
+| | Área | Dónde lo practico |
+|---|---|---|
+| 🧬 | **Informática forense** | Mi TFG trata sobre la cadena de custodia y el almacenamiento de evidencias forenses en un entorno post-cuántico |
+| 🦠 | **Análisis de malware** | Análisis con CAPEv2, Ghidra, DIE, pefile y VirusTotal |
+| 🔓 | **Pentesting** | Auditorías web y de infraestructura en entornos controlados: reconocimiento, explotación y post-explotación |
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -127,6 +138,7 @@ ml / ia   : librerías de ML · LSTM · Transformers · GANs · CNN/RNN
 - 📜 **Certificaciones:** *Generative AI with Diffusion Models* (NVIDIA), Desarrollo con IA, Ciberseguridad y Hacking Ético, Google AI.
 - 🥇 **1.er puesto en el III Malackathon 2026** (UMA), reto de Mercedes-Benz. También participé en el **Malackathon 2025**, con una aplicación de apoyo a facultativos de salud mental.
 - 🏁 **Reto Enseña 4.0 2026** (Oracle).
+- 🎤 **init.g (Málaga) 2026:** asistí y salí con muchos conocimientos nuevos y más ganas de seguir aprendiendo.
 
 <!-- CONTACTO ADICIONAL: si quieres mostrar tu correo públicamente, añade aquí una línea con él. -->
 
