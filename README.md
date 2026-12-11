@@ -9,21 +9,25 @@
 ![Full-stack](https://img.shields.io/badge/-Full--stack-0a0e14?style=flat-square&logo=react&logoColor=00ff9c)
 ![Homelab](https://img.shields.io/badge/-Homelab-0a0e14?style=flat-square&logo=linux&logoColor=00d1ff)
 
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0a0e14?style=flat-square&logo=linkedin&logoColor=00ff9c)](https://www.linkedin.com/in/alfonso-del-alamo-ochoa-5b2b61281)
+
 </div>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
 ## 🖥️ `> whoami`
 
-Estudiante de **4.º del Grado en Ciberseguridad e Inteligencia Artificial**. Me muevo entre la **seguridad defensiva**, la **IA aplicada** y el **desarrollo full-stack**, y lo pruebo todo en mi propio laboratorio.
-Busco mi **primer empleo (perfil junior)** para seguir aprendiendo en un equipo y aportar desde el primer día.
+Estudiante de **4.º del Grado en Ciberseguridad e Inteligencia Artificial** en la **Universidad de Málaga**. Me interesa la intersección entre la **ciberseguridad** y el **aprendizaje profundo**, y lo practico con proyectos reales, retos y mi propio laboratorio.
+Busco mi **primer empleo (perfil junior)** para aportar desde el primer día y seguir aprendiendo en un equipo.
 
 ```text
 $ cat perfil.txt
-rol       : estudiante -> junior en ciberseguridad / IA
-enfoque   : defender, medir y automatizar
+rol        : estudiante -> junior en ciberseguridad / IA
+estudios   : Grado en Ciberseguridad e IA (UMA), 4.º curso
+enfoque    : defender, medir y automatizar
 laboratorio: homelab propio (en construcción)
-fuera_del_terminal: fútbol ⚽ y vida activa
+idiomas    : ES nativo | EN B2 | FR B1
+fuera_del_terminal: deporte de alto nivel (Campeón de España)
 ```
 
 <img src="assets/divider.svg" alt="" width="100%">
@@ -35,11 +39,27 @@ fuera_del_terminal: fútbol ⚽ y vida activa
 | 🧪 | **Homelab:** montando mi laboratorio en casa para practicar seguridad defensiva en un entorno controlado |
 | 🎓 | **TFG:** almacenamiento de **evidencias forenses en un entorno post-cuántico** (cadena de custodia y firma digital post-cuántica) |
 | 📈 | **Asistente de trading con dinero ficticio** y precios reales de mercado (Python + Streamlit), para probar decisiones asistidas por IA sin riesgo |
-| 🛡️ | **Portfolio de proyectos** de seguridad, IA aplicada y full-stack, publicados aquí con README, demo y tests |
+| 🛡️ | **Portfolio** de proyectos de seguridad, IA aplicada y full-stack, publicados aquí con README, demo y tests |
 
 <img src="assets/divider.svg" alt="" width="100%">
 
 ## 📂 `> ls ~/proyectos`
+
+### 🔐 [JumeXBiometrics](https://github.com/Viiktor08/JumeXBiometrics) &nbsp;·&nbsp; *colaboración*
+
+> Sistema de **reconocimiento facial** en Python para la asignatura de *Sistemas Biométricos*: encuentra la cara, genera el *template* y permite **inscribir, verificar e identificar** personas.
+
+- **Seguridad:** base de datos protegida con **firma criptográfica**, **modelo de amenazas** documentado (qué ataque para cada defensa y cómo se comprueba) y defensas con tests.
+- **Biometría:** **ArcFace** como extractor principal, con umbrales calibrados sobre LFW y evaluación con curvas DET/ROC/CMC.
+- **Producto:** CLI y web (**JumeX Lens**), todo en **Docker** y arrancable con un solo comando.
+
+### 📊 [Malackathon 2026: segmentación de clientes de Mercedes-Benz](https://github.com/Viiktor08/Malackathon2026) &nbsp;·&nbsp; *colaboración* &nbsp;·&nbsp; [📈 dashboard](https://viiktor08.github.io/Malackathon2026/outputs/dashboard_segmentos.html)
+
+> Reto de Mercedes-Benz Group Services Madrid en el **III Malackathon (UMA)**: segmentar con aprendizaje no supervisado una base de unos 300.000 registros para que marketing pueda personalizar sus acciones. Equipo Benji, **🥇 1.er puesto**: 4 retos básicos y 3 avanzados en una jornada.
+
+- **Datos y modelo:** de una fila por vehículo a **173.456 clientes**, pipeline de scikit-learn con 28 variables y **K-Means con k = 7** (codo, silhouette, Davies-Bouldin y estabilidad entre semillas).
+- **Validación:** comparativa con GMM, Ward y DBSCAN, PCA y **Jackknife** (20 submuestras) con un 99,8 % de clientes que mantienen segmento de media.
+- **Entrega:** informe en PDF, dashboard interactivo y tests.
 
 ### 🧪 [Formulatex](https://github.com/Alfon2705/Formulatex) &nbsp;·&nbsp; [🌐 demo en vivo](https://formulatex.vercel.app/)
 
@@ -48,6 +68,18 @@ fuera_del_terminal: fútbol ⚽ y vida activa
 - **IA:** reconocimiento de estructuras complejas (matrices, integrales, símbolos griegos) con la API de Gemini.
 - **Frontend:** React + Vite + TypeScript, renderizado con KaTeX y estilos con Tailwind.
 - **Despliegue:** publicado en Vercel.
+
+<details>
+<summary><b>🗂️ Otros trabajos (sin repositorio público)</b></summary>
+
+<br>
+
+- **Análisis SBOM:** co-desarrollo de una plataforma web para gestionar componentes de software a partir de SBOM, con IA para priorizar y analizar vulnerabilidades de forma automatizada.
+- **Deep Learning:** evaluación de la capacidad predictiva de redes **LSTM** sobre criptoactivos (datasets de Kaggle), con arquitecturas como Transformers, GANs, CNN y RNN.
+- **Pentesting:** auditorías web y de infraestructura **en entornos controlados**: reconocimiento, explotación y post-explotación.
+- **Reto Enseña 4.0 2026 (Oracle):** aplicación del Mundial 2026 con herramientas de Oracle.
+
+</details>
 
 <!--
 =====================================================================
@@ -70,20 +102,33 @@ Quita lo que no vayas a hacer: un roadmap sin cumplir resta.
 ## 🧰 `> stack`
 
 ![Python](https://img.shields.io/badge/-Python-0a0e14?style=flat-square&logo=python&logoColor=00ff9c)
-![TypeScript](https://img.shields.io/badge/-TypeScript-0a0e14?style=flat-square&logo=typescript&logoColor=00d1ff)
+![C](https://img.shields.io/badge/-C-0a0e14?style=flat-square&logo=c&logoColor=00d1ff)
+![R](https://img.shields.io/badge/-R-0a0e14?style=flat-square&logo=r&logoColor=00ff9c)
+![SQL](https://img.shields.io/badge/-SQL-0a0e14?style=flat-square&labelColor=0a0e14&color=0a0e14)
+![JavaScript](https://img.shields.io/badge/-JavaScript-0a0e14?style=flat-square&logo=javascript&logoColor=00d1ff)
+![TypeScript](https://img.shields.io/badge/-TypeScript-0a0e14?style=flat-square&logo=typescript&logoColor=00ff9c)
+![HTML5](https://img.shields.io/badge/-HTML%2FCSS-0a0e14?style=flat-square&logo=html5&logoColor=00d1ff)
 ![React](https://img.shields.io/badge/-React-0a0e14?style=flat-square&logo=react&logoColor=00ff9c)
-![Vite](https://img.shields.io/badge/-Vite-0a0e14?style=flat-square&logo=vite&logoColor=00d1ff)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-0a0e14?style=flat-square&logo=tailwindcss&logoColor=00ff9c)
-![Node.js](https://img.shields.io/badge/-Node.js-0a0e14?style=flat-square&logo=nodedotjs&logoColor=00d1ff)
-![Linux](https://img.shields.io/badge/-Linux-0a0e14?style=flat-square&logo=linux&logoColor=00ff9c)
 ![Docker](https://img.shields.io/badge/-Docker-0a0e14?style=flat-square&logo=docker&logoColor=00d1ff)
 ![Git](https://img.shields.io/badge/-Git-0a0e14?style=flat-square&logo=git&logoColor=00ff9c)
-![Vercel](https://img.shields.io/badge/-Vercel-0a0e14?style=flat-square&logo=vercel&logoColor=00d1ff)
 
-<!-- CONTACTO: añade aquí tus enlaces reales (LinkedIn, correo...) y descomenta.
-## 📫 `> contact`
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0a0e14?style=flat-square&logo=linkedin&logoColor=00ff9c)](TU_URL)
--->
+```text
+redes     : Wireshark · GNS3 · Burp Suite · Snort · Hping3
+malware   : CAPEv2 · DIE · Ghidra · VirusTotal · pefile · VirtualBox · VMware
+ml / ia   : librerías de ML · LSTM · Transformers · GANs · CNN/RNN
+```
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 🏆 `> logros`
+
+- 🥇 **Deportista de Alto Nivel de la UMA** y **Campeón de España**.
+- 🎓 **Premio Ciudad de Málaga 2023** a la excelencia académica (Bachillerato con 10 de media y matrícula de honor).
+- 📜 **Certificaciones:** *Generative AI with Diffusion Models* (NVIDIA), Desarrollo con IA, Ciberseguridad y Hacking Ético, Google AI.
+- 🥇 **1.er puesto en el III Malackathon 2026** (UMA), reto de Mercedes-Benz. También participé en el **Malackathon 2025**, con una aplicación de apoyo a facultativos de salud mental.
+- 🏁 **Reto Enseña 4.0 2026** (Oracle).
+
+<!-- CONTACTO ADICIONAL: si quieres mostrar tu correo públicamente, añade aquí una línea con él. -->
 
 <img src="assets/divider.svg" alt="" width="100%">
 
