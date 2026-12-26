@@ -26,7 +26,7 @@ rol        : estudiante -> junior en ciberseguridad / IA
 estudios   : Grado en Ciberseguridad e IA (UMA), 4.º curso
 enfoque    : defender, medir y automatizar
 favoritos  : informática forense | análisis de malware | pentesting
-laboratorio: homelab propio (en construcción)
+laboratorio: homelab propio (Raspberry Pi + Home Assistant)
 idiomas    : ES nativo | EN B2 | FR B1
 fuera_del_terminal: deporte de alto nivel (Campeón de España)
 ```
@@ -47,7 +47,8 @@ fuera_del_terminal: deporte de alto nivel (Campeón de España)
 
 | | En qué estoy |
 |---|---|
-| 🧪 | **Homelab:** montando mi laboratorio en casa para practicar seguridad defensiva en un entorno controlado, mejorar mi manejo de redes y montar servicios útiles para mi casa |
+| 🧪 | **Homelab:** servidor doméstico en **Raspberry Pi 4** con Docker y **Home Assistant** (con un gemelo digital 3D de mi casa) para mejorar mi manejo de redes, montar servicios útiles para mi casa y practicar seguridad defensiva en un entorno controlado |
+| 🛠️ | **Asistente de comandos para pentesting** (en desarrollo): autocompletado en zsh que explica cada opción y avisa de requisitos y ruido |
 | 🎓 | **TFG:** almacenamiento de **evidencias forenses en un entorno post-cuántico** (cadena de custodia y firma digital post-cuántica) |
 | 📈 | **Asistente de trading con dinero ficticio** y precios reales de mercado (Python + Streamlit), para probar decisiones asistidas por IA sin riesgo |
 | 🛡️ | **Portfolio** de proyectos de seguridad, IA aplicada y full-stack, publicados aquí con README, demo y tests |
@@ -80,6 +81,15 @@ fuera_del_terminal: deporte de alto nivel (Campeón de España)
 - **Frontend:** React + Vite + TypeScript, renderizado con KaTeX y estilos con Tailwind.
 - **Despliegue:** publicado en Vercel.
 
+### 🛠️ Asistente de comandos para pentesting &nbsp;·&nbsp; *en desarrollo*
+
+> Herramienta de terminal para **Kali** que no se limita a repetir el `man`: ayuda a **escribir y entender** comandos de herramientas de pentesting. Repositorio privado por ahora.
+
+- **Mientras escribes:** al pulsar Tab en **zsh**, sugiere solo las opciones que tienen sentido con lo ya escrito, explica cada una y propone valores reales del sistema (listas de contraseñas, interfaces de red, scripts instalados).
+- **Antes de ejecutar:** explica el comando completo sin lanzarlo y avisa de requisitos (root), opciones incompatibles y nivel de ruido.
+- **Catálogo por fases** del pentesting, con herramientas de línea de comandos y de consola (planificado).
+- **Diseño:** Python y una ficha YAML por herramienta. No ejecuta ninguna herramienta ni toca objetivos, y está pensado solo para laboratorio propio o con autorización.
+
 <details>
 <summary><b>🗂️ Otros trabajos (sin repositorio público)</b></summary>
 
@@ -110,6 +120,50 @@ Quita lo que no vayas a hacer: un roadmap sin cumplir resta.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
+## 🏠 `> homelab`
+
+Servidor doméstico propio sobre una **Raspberry Pi 4** con el que automatizo y monitorizo mi casa. Lo diseño, lo mantengo y lo voy ampliando por mi cuenta.
+
+```text
+$ ./homelab --resumen
+hardware  : Raspberry Pi 4 · Debian
+servicios : Docker Compose (un único proyecto declarativo)
+casa      : Home Assistant + gemelo digital 3D
+acceso    : VPN mesh (Tailscale), nada expuesto a Internet
+copias    : automáticas, cifradas, con verificación de restauración
+```
+
+### 🧱 Infraestructura
+
+- **Debian + Docker Compose:** todos los servicios en un único proyecto declarativo, con imágenes **fijadas por digest** para actualizar de forma reproducible y poder volver atrás.
+- **Home Assistant** como centro de la casa, actualizado con un procedimiento que incluye copia previa de la configuración y plan de rollback.
+- **Acceso remoto sin abrir puertos** con una VPN mesh (**Tailscale**).
+- **Endurecimiento:** actualizaciones de seguridad automáticas, rotación de logs, revisión de la superficie de ataque (puertos, tokens, redes, IPv6) y secretos fuera del código.
+- **Copias de seguridad** automáticas y cifradas a la nube, con verificación de restauración.
+- **Observabilidad:** panel de estado, métricas del sistema, gestor de contenedores y test de velocidad periódico.
+
+### 🔌 Integración de dispositivos
+
+Luces, enchufes y relés de varios fabricantes (Wi-Fi, Zigbee, BLE), mandos IR/RF, TV y sensores de energía y temperatura, unificados en una sola plataforma. Incluye el diagnóstico de problemas reales: IPs que cambian por DHCP, integraciones que dejan de responder o redes con dos subredes.
+
+### 🧊 Gemelo digital 3D de la casa
+
+Visor 3D hecho a medida con **Three.js**, incrustado en el panel de Home Assistant y alimentado con el estado real de los dispositivos.
+
+- La casa modelada por plantas, con mobiliario y objetos, **generada desde datos** (plano en JSON, sin editor 3D).
+- **Estado en vivo:** lo encendido brilla y un clic enciende o apaga el dispositivo real.
+- **Ciclo día/noche** según la posición real del sol, con sombras, cielo, estrellas y niebla.
+- **Vinculación objeto ↔ dispositivo** configurable desde la propia interfaz.
+- Animaciones (puertas, ventiladores, luces navideñas) y modo de prueba sin conexión.
+- Un único fichero HTML autocontenido, sin dependencias externas en ejecución.
+
+### 🧩 Otras piezas
+
+- **Panel propio** con estética tipo iOS, generado por script a partir de las entidades reales.
+- **Inventario de red automático** (script + cron) con detección de dispositivos nuevos.
+
+<img src="assets/divider.svg" alt="" width="100%">
+
 ## 🧰 `> stack`
 
 ![Python](https://img.shields.io/badge/-Python-0a0e14?style=flat-square&logo=python&logoColor=00ff9c)
@@ -121,12 +175,15 @@ Quita lo que no vayas a hacer: un roadmap sin cumplir resta.
 ![HTML5](https://img.shields.io/badge/-HTML%2FCSS-0a0e14?style=flat-square&logo=html5&logoColor=00d1ff)
 ![React](https://img.shields.io/badge/-React-0a0e14?style=flat-square&logo=react&logoColor=00ff9c)
 ![Docker](https://img.shields.io/badge/-Docker-0a0e14?style=flat-square&logo=docker&logoColor=00d1ff)
+![Home Assistant](https://img.shields.io/badge/-Home%20Assistant-0a0e14?style=flat-square&logo=homeassistant&logoColor=00ff9c)
+![Three.js](https://img.shields.io/badge/-Three.js-0a0e14?style=flat-square&logo=threedotjs&logoColor=00d1ff)
 ![Git](https://img.shields.io/badge/-Git-0a0e14?style=flat-square&logo=git&logoColor=00ff9c)
 
 ```text
 redes     : Wireshark · GNS3 · Burp Suite · Snort · Hping3
 malware   : CAPEv2 · DIE · Ghidra · VirusTotal · pefile · VirtualBox · VMware
 ml / ia   : librerías de ML · LSTM · Transformers · GANs · CNN/RNN
+homelab   : Raspberry Pi · Debian · Docker Compose · Home Assistant · Tailscale · Three.js · Bash
 ```
 
 <img src="assets/divider.svg" alt="" width="100%">
